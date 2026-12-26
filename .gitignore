@@ -1,0 +1,77 @@
+# O projeto Unity fica em uma subpasta do repositório ("Volley Guy/").
+# "/*/" ancora as regras na raiz do projeto, para não ignorar por engano
+# pastas de mesmo nome dentro de Assets/ (ex.: Assets/Art/Library).
+#
+# Os arquivos .meta SEMPRE devem ser versionados junto com seus assets.
+
+# ---------- Unity: pastas geradas ----------
+/*/[Ll]ibrary/
+/*/[Tt]emp/
+/*/[Oo]bj/
+/*/[Ll]ogs/
+/*/[Uu]ser[Ss]ettings/
+/*/[Mm]emoryCaptures/
+/*/[Rr]ecordings/
+/*/.utmp/
+
+# ---------- Unity: builds ----------
+/*/[Bb]uild/
+/*/[Bb]uilds/
+*.apk
+*.aab
+*.app
+*.unitypackage
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# ---------- Unity: arquivos temporários em Assets ----------
+/*/[Aa]ssets/_Recovery/
+/*/[Aa]ssets/_Recovery.meta
+/*/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+sysinfo.txt
+mono_crash.*
+
+# ---------- Unity: Addressables (conteúdo gerado) ----------
+/*/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/*/[Aa]ssets/[Ss]treamingAssets/aa/
+/*/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/*/ServerData/
+
+# ---------- IDEs (projetos gerados pela Unity) ----------
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.DotSettings.user
+.vs/
+.vscode/
+.idea/
+.gradle/
+/*/[Aa]ssets/Plugins/Editor/JetBrains*
+ExportedObj/
+
+# ---------- Símbolos de depuração ----------
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+
+# ---------- Segredos ----------
+*.keystore
+*.jks
+.env
+.env.*
+
+# ---------- Sistema operacional ----------
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# ---------- Diversos ----------
+*.log
+*.tmp
+*.swp
+*~
